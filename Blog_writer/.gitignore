@@ -1,0 +1,12 @@
+.env
+node_modules/
+logs/
+.next/
+out/
+downloads/
+storageState.json
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.cursor

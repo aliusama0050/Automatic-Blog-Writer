@@ -1,0 +1,113 @@
+﻿# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+.next/
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+
+# Log files
+logs/
+*.log
+log/
+
+# Download and output directories (application data)
+Blog_writer/downloads/
+Blog_writer/src/downloads/
+Blog_writer/output/
+Blog_writer/out/
+bw/downloads/
+bw/output/
+bw/json/
+
+# Chrome profile data
+chrome-profile/
+Blog_writer/chrome-profile/
+bw/chrome-profile/
+
+# Storage state (authentication)
+storageState.json
+Blog_writer/storageState.json
+bw/storageState.json
+
+# Generated files
+*.html
+!public/*.html
+*.json
+!package.json
+!tsconfig.json
+!jsconfig.json
+!.eslintrc.json
+!*.config.json
+!public/**/*.json
+
+# Screenshots and traces
+screenshots/
+traces/
+*.png
+*.jpg
+*.jpeg
+!public/**/*.png
+!public/**/*.jpg
+
+# Testing
+coverage/
+.nyc_output/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Cursor IDE
+.cursor/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Debug files
+.pnpm-debug.log*
+.eslintcache
+
+# Optional: Vercel deployment
+.vercel
+
+# Optional: Turbopack
+.turbopack/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Puppeteer
+.puppeteer-browser-cache/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat

@@ -1,0 +1,22 @@
+version: "3.9"
+
+services:
+  opal-runner:
+    build: .
+    container_name: opal-runner
+    env_file:
+      - .env
+    ports:
+      - "8080:8080"
+    volumes:
+      # Persist raw downloads and sanitized outputs
+      - ./volumes/downloads:/app/src/downloads
+      - ./volumes/out:/app/src/out
+    # Chrome needs shared memory; improves stability
+    shm_size: "1gb"
+    # Healthcheck: your API should expose /healthz (added below)
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/healthz"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
